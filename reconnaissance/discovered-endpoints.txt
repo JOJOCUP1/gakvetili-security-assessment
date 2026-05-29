@@ -1,0 +1,49 @@
+# Discovered API Endpoints
+
+## Authentication
+- POST /api/v1/auth/register
+- POST /api/v1/auth/login
+- POST /api/v1/auth/logout
+- POST /api/v1/auth/refresh
+- POST /api/v1/auth/email/otp:verify
+- POST /api/v1/auth/email/otp:resend
+- POST /api/v1/auth/password-reset/email
+- POST /api/v1/auth/password-reset/phone
+- POST /api/v1/auth/password-reset/confirm
+- POST /api/v1/auth/mfa/totp/enroll:start
+- POST /api/v1/auth/mfa/totp/enroll:verify
+- POST /api/v1/auth/mfa/totp:disable
+- GET  /api/v1/auth/sessions
+- POST /api/v1/auth/sessions/{id}/revoke
+- POST /api/v1/auth/sessions/revoke-others
+
+## Account
+- GET    /api/v1/account/me/settings
+- PATCH  /api/v1/account/me/settings
+- DELETE /api/v1/account/me
+- GET    /api/v1/account/me/notifications
+
+## Teachers (Authenticated)
+- GET /api/v1/teachers/me/profile-details
+- GET /api/v1/teachers/me/dashboard
+- GET /api/v1/teachers/me/my-page
+- PUT /api/v1/teachers/me/my-page/email
+- PUT /api/v1/teachers/me/basic-info
+- POST /api/v1/teachers/me/bio
+- POST /api/v1/teachers/me/phone/otp:send
+- POST /api/v1/teachers/me/phone/otp:verify
+- POST /api/v1/teachers/me/email/otp:verify
+
+## Public
+- GET /api/v1/public/teachers
+- GET /api/v1/public/teachers/{id}
+- GET /api/v1/public/catalog/subjects
+- GET /api/v1/public/catalog/locations/countries
+
+## Other
+- GET  /api/v1/calendar/teacher
+- GET  /api/v1/legal-documents
+- GET  /api/v1/lesson-types
+- GET  /api/v1/subjects
+- POST /api/v1/lessons/individual-series
+- POST /api/v1/lessons/group-series

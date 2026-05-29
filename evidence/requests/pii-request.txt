@@ -1,0 +1,32 @@
+# PII Exposure – Request Example
+
+## Request
+
+```
+GET /api/v1/public/teachers/{teacher-id} HTTP/2
+Host: api.gakvetili.ge
+```
+
+## Response (Redacted)
+
+```json
+{
+  "teacherId": "[REDACTED]",
+  "displayName": "Name L.",
+  "age": [REDACTED],
+  "address": {
+    "addressText": "[REDACTED - street and building]",
+    "addressDescription": "[REDACTED]"
+  },
+  "educations": [
+    {
+      "universityName": "[REDACTED]",
+      "faculty": "[REDACTED]"
+    }
+  ]
+}
+```
+
+## Notes
+
+No authentication header was included in the request. The response included sensitive personal data.

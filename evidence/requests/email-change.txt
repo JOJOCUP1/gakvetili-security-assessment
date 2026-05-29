@@ -1,0 +1,26 @@
+# Email Change – Request Example
+
+## Request
+
+```
+PUT /api/v1/teachers/me/my-page/email HTTP/2
+Host: api.gakvetili.ge
+Authorization: Bearer [REDACTED]
+Content-Type: application/json
+
+{"email": "newemail@example.com"}
+```
+
+## Response
+
+```json
+{
+  "email": "newemail@example.com",
+  "emailVerified": false
+}
+```
+
+## Notes
+
+Email was updated immediately. No confirmation sent to original email address.
+Old email login no longer worked after this change.
